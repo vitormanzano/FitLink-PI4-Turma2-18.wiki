@@ -6,4 +6,9 @@ RF3 - Um usuário, quando logado como aluno, deve ser capaz de procurar por pers
 <br>
 RF4 - Um usuário, quando logado como aluno, deve ser capaz de solicitar os serviços de um personal/treinador.
 <br>
-RF5 - Um usuário, quando logado como aluno, deve ser capaz de visualizar a sua planilha de treino
+RF5 - Um usuário, quando logado como aluno, deve ser capaz de visualizar a sua planilha de treino.
+<br>
+RF6 - Um usuário, quando logado como aluno, deve ser capaz de cadastrar suas medidas corporais.
+<br>
+RF7 - Um usuário, quando logado como aluno, deve ser capaz de editar suas medidas corporais.
+<br>
