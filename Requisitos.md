@@ -5,4 +5,5 @@ RF2 - Usuários devem poder fazer login.
 RF3 - Um usuário, quando logado como aluno, deve ser capaz de procurar por personais cadastrados no aplicativo.
 <br>
 RF4 - Um usuário, quando logado como aluno, deve ser capaz de solicitar os serviços de um personal/treinador.
-<br>https://github.com/vitormanzano/FitLink---PI4---Turma2-18/wiki/_new
+<br>
+RF5 - Um usuário, quando logado como aluno, deve ser capaz de visualizar a sua planilha de treino
