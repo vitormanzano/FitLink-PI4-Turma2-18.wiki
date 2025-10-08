@@ -12,3 +12,6 @@ RF6 - Um usuário, quando logado como aluno, deve ser capaz de cadastrar suas me
 <br>
 RF7 - Um usuário, quando logado como aluno, deve ser capaz de editar suas medidas corporais.
 <br>
+RF8 - Um usuário, quando logado como personal, deve ser capaz de procurar por alunos cadastrados no aplicativo.
+<br>
+RF9 - Um usuário, quando logado como personal, deve ser capaz de enviar treinos para seus alunos.
